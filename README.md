@@ -24,9 +24,3 @@
 5. Currency change — "Show prices in dollars"
 6. Feature details — "Tell me about the Terra's features"
 7. General info — "What's your most affordable car"
-
-## What I'd Build Next
-- Real backend with booking confirmations via email
-- User authentication and saved preferences
-- Voice input with Web Speech API
-- More car models and 360° image viewer
